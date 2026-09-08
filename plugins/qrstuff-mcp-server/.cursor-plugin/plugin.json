@@ -2,19 +2,24 @@
   "name": "qrstuff-mcp-server",
   "displayName": "QRStuff MCP Server",
   "version": "0.1.0",
-  "description": "Adds the QRStuff MCP server to Cursor",
+  "description": "Official QRStuff plugin for Cursor. Connects the QRStuff MCP server so agents can generate and manage QR codes.",
   "author": {
     "name": "QRStuff Team",
     "email": "engineering@qrstuff.com"
   },
+  "homepage": "https://www.qrstuff.com",
+  "repository": "https://github.com/qrstuff/cursor-plugins",
   "license": "MIT",
   "keywords": [
     "qrstuff",
-    "mcp",
-    "server",
-    "qrcg",
+    "qr code",
+    "qr code generator",
     "qrcode",
     "qrcode-generator",
+    "mcp",
+    "mcp-server",
+    "barcode",
+    "generator",
     "cursor"
   ],
   "logo": "assets/logo.png"

@@ -1,14 +1,14 @@
 # QRStuff Cursor Plugins
 
-A Cursor plugin repository for QRStuff integrations. It currently packages the **QRStuff MCP Server** plugin so Cursor can connect to the hosted QRStuff MCP endpoint without manually editing MCP configuration.
+A Cursor plugin repository for QRStuff integrations. It packages the official **QRStuff MCP Server** plugin (`qrstuff-mcp-server`) so Cursor agents can generate and manage QR codes seamlessly via the hosted QRStuff MCP endpoint without manual configuration.
 
 ## What's in here
 
-This repository is a Cursor multi-plugin repository (`qrstuff-cursor-plugins`) that currently distributes one plugin:
+This repository is a Cursor multi-plugin repository (`qrstuff-cursor-plugins`) that currently distributes:
 
 | Plugin               | Description                                                                                                                                              |
 | :------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `qrstuff-mcp-server` | Adds the QRStuff [MCP server](https://mcp.qrstuff.ai/mcp) to Cursor, giving agents access to QRStuff tools for QR code generation and related workflows. |
+| `qrstuff-mcp-server` | Official QRStuff plugin for Cursor. Connects the QRStuff [MCP server](https://mcp.qrstuff.ai/mcp) so agents can generate and manage QR codes. |
 
 When the plugin is installed, Cursor registers the remote MCP server at `https://mcp.qrstuff.ai/mcp` as `qrstuff`.
 
@@ -18,11 +18,15 @@ When the plugin is installed, Cursor registers the remote MCP server at `https:/
 
 ## Installation
 
-Install the plugin from the Cursor plugin marketplace once it is listed:
+### Cursor Marketplace
+
+Install directly in Cursor using the command palette or chat:
 
 ```text
 /add-plugin qrstuff-mcp-server
 ```
+
+Or open **Cursor Settings** (`Ctrl+,` / `Cmd+,`) → **Plugins** / **Customize** → Search for **qrstuff** → Click **Install**.
 
 For local development or testing, copy or symlink the `plugins/qrstuff-mcp-server` directory into Cursor's local plugins directory:
 
